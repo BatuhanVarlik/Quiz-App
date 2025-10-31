@@ -1,0 +1,190 @@
+/* src/App.css (Vite'ın varsayılan stillerini silip bunu yapıştırın) */
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  background-color: #2b3e50; /* Koyu mavi-gri arka plan */
+  color: #ffffff;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #34495e;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.baslangic-ekrani {
+  text-align: center;
+  color: #ecf0f1;
+}
+
+.baslangic-ekrani h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.secim-alani {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+}
+
+.secim-alani select {
+  padding: 12px;
+  font-size: 1.1rem;
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  border: 2px solid #3498db;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.secim-alani select:focus {
+  outline: none;
+  border-color: #2980b9;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+.secim-alani select option {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+}
+
+.basla-butonu {
+  margin-top: 20px;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  color: #ecf0f1;
+  background-color: #3498db;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.basla-butonu:hover {
+  background-color: #2980b9;
+}
+
+.quiz-container {
+  width: 100%;
+}
+
+.soru-bolumu {
+  margin-bottom: 25px;
+}
+
+.soru-sayisi {
+  font-size: 1.1rem;
+  color: #bdc3c7; /* Gri */
+  margin-bottom: 10px;
+}
+
+.soru-sayisi span {
+  font-weight: 600;
+  color: #ffffff; /* Beyaz */
+}
+
+.soru-metni {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #ecf0f1; /* Neredeyse beyaz */
+}
+
+.cevap-bolumu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cevap-butonu.incorrect, .cevap-butonu.correct {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #34495e; /* Kutu rengi */
+  background-color: #ecf0f1; /* Neredeyse beyaz */
+  border: 2px solid #bdc3c7; /* Gri border */
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.cevap-butonu.correct{
+  background-color: #2ecc71; /* Yeşil */
+  color: white;
+  border-color: #27ae60;
+}
+
+/* Bu kural da zaten App.css dosyamızda var */
+.cevap-butonu.incorrect {
+  background-color: #e74c3c; /* Kırmızı */
+  color: white;
+  border-color: #c0392b;
+}
+/* Skor ekranı stilleri */
+.skor-ekrani {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.skor-ekrani h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.skor-ekrani p {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2ecc71; /* Yeşil */
+  margin: 15px 0 25px 0;
+}
+
+.skor-ekrani button {
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background-color: #3498db; /* Mavi */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.skor-ekrani button:hover {
+  background-color: #45a049;
+}
+
+.yukleniyor {
+  text-align: center;
+  padding: 20px;
+}
+
+.yukleniyor h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.yukleniyor p {
+  color: #666;
+}
+
